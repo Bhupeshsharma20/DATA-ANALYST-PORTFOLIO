@@ -18,10 +18,10 @@ Python, Pandas, NumPy, Matplotlib
 ## Key Insights
 (Replace these with YOUR real numbers after running the code)
 - Overall churn rate is **26.5%**
-- Month-to-month customers churn at ** 45.8**, versus **2.5%** for two-year contracts
+- Month-to-month customers churn at 45.8%, versus 2.5% for two-year contracts
 - Customers in their first 12 months are the highest risk
 - Higher monthly charges are linked to higher churn
-- Churned customers account for **30.5%** of monthly revenue
+- Churned customers account for  30.5% of monthly revenue
 
 ## Recommendations
 - Offer discounts to move month-to-month customers to 1-2 year contracts
@@ -35,7 +35,7 @@ Python, Pandas, NumPy, Matplotlib
 ## How to Run
 ```
 pip install pandas numpy matplotlib
-python churn_analysis.py data/Telco-Customer-Churn.csv
+python churn_analysis.py data/telco.csv
 ```
 
 ## Folder Structure
