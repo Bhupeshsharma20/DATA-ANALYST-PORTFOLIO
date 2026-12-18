@@ -1,4 +1,4 @@
-# DATA-ANALYST-PORTFOLIO
+# data-analyst-portfolio
 
 Hi, I'm Bhupesh, an MCA graduate (2025) interested in data analytics.
 Skills: SQL, Excel, Power BI, Python (Pandas, NumPy, Matplotlib)
